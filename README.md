@@ -64,10 +64,10 @@ sending, paying, approving, logging. That line is drawn in amber on every card b
 
 <!-- NOW:START -->
 ` 7d ago`  [**lensbite**](https://github.com/krushna-sahu1/lensbite)<br>
-` 7d ago`  [**agentic_dish**](https://github.com/krushna-sahu1/agentic_dish)<br>
-`23d ago`  [**unified-inbox**](https://github.com/krushna-sahu1/unified-inbox)
+` 8d ago`  [**agentic_dish**](https://github.com/krushna-sahu1/agentic_dish)<br>
+`24d ago`  [**unified-inbox**](https://github.com/krushna-sahu1/unified-inbox)
 
-<sub>updated 04 Dec 2026, 13:28 IST by <code>scripts/build.py</code></sub>
+<sub>updated 05 Dec 2026, 02:24 IST by <code>scripts/build.py</code></sub>
 <!-- NOW:END -->
 
 </td>
