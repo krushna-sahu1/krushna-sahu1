@@ -64,10 +64,10 @@ sending, paying, approving, logging. That line is drawn in amber on every card b
 
 <!-- NOW:START -->
 ` 1d ago`  [**agentic_dish**](https://github.com/krushna-sahu1/agentic_dish)<br>
-` 3d ago`  [**greedy-booking-assistant**](https://github.com/krushna-sahu1/greedy-booking-assistant)<br>
-` 6d ago`  [**plugshelf**](https://github.com/krushna-sahu1/plugshelf)
+` 4d ago`  [**greedy-booking-assistant**](https://github.com/krushna-sahu1/greedy-booking-assistant)<br>
+` 7d ago`  [**plugshelf**](https://github.com/krushna-sahu1/plugshelf)
 
-<sub>updated 12 Dec 2026, 15:09 IST by <code>scripts/build.py</code></sub>
+<sub>updated 13 Dec 2026, 10:02 IST by <code>scripts/build.py</code></sub>
 <!-- NOW:END -->
 
 </td>
